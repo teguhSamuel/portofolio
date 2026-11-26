@@ -250,7 +250,7 @@
           Seorang Full-Stack Developer <span class="mark">web</span> dan <span class="mark">Android</span>.
         </h1>
         <p class="in d3 mt-6 max-w-xl text-lg text-muted" data-i="hero_text">
-          Saya Marlay Mizan Nurrohman biasa dipanggil Mizan. Berpengalaman dalam merancang dan mengembangkan sistem end-to-end, mulai dari arsitektur database, manajemen API, hingga antarmuka pengguna untuk aplikasi monitoring, keuangan, sistem absensi, dan Point of Sale (POS), dll.
+          Saya Marlay Mizan Nurrohman—biasa dipanggil Mizan. Berpengalaman dalam merancang dan mengembangkan sistem end-to-end, mulai dari arsitektur database, manajemen API, hingga antarmuka pengguna untuk aplikasi monitoring, keuangan, sistem absensi, dan Point of Sale (POS), dll.
         </p>
         <div class="in d4 mt-8 flex flex-wrap gap-3">
           <a href="#proyek" class="btn btn-primary"><span data-i="hero_cta1">Lihat proyek</span>
@@ -401,18 +401,142 @@
 <script>
   var PROFILE = { whatsapp: '087821250956', email: 'mingkhmes00@gmail.com', linkedin: 'mizan-nurrohman-7899a634b', gitlab: 'mizannurrohman70', instagram: '___mingkhems', cv: '' };
   var PROJECTS = [
-    { t: 'CBM', p: 'web', c: '#ff6b3d', img: 'cbm', d: 'Platform pemantauan kondisi mesin real time untuk mendeteksi anomali di berbagai zona operasional, mendukung predictive maintenance, dan mengoptimalkan umur alat industri.', e: 'Real-time machine condition monitoring platform that detects anomalies across operational zones, supports predictive maintenance, and extends the lifespan of industrial equipment.', s: ['CodeIgniter', 'MySQL', 'jQuery'] },
-    { t: 'OVH', p: 'web', c: '#38d0c0', img: 'ovh', d: 'Sistem manajemen siklus kerja dan evaluasi performa karyawan berbasis Laravel dan Vue.js, dilengkapi notifikasi real time untuk efisiensi operasional.', e: 'Work cycle management and employee performance evaluation system built with Laravel and Vue.js, with real-time notifications for operational efficiency.', s: ['Laravel', 'Vue.js', 'FCM', 'MySQL'] },
-    { t: 'BMS', p: 'web', c: '#f5b83d', img: 'bms', d: 'Sistem manajemen untuk melacak dan menyelesaikan gangguan teknis mesin, dilengkapi analitik untuk mempercepat perbaikan dan menjaga stabilitas produksi.', e: 'Management system for tracking and resolving machine technical issues, with analytics to speed up repairs and keep production stable.', s: ['CodeIgniter', 'Bootstrap', 'MySQL'] },
-    { t: 'Attendance Pincuran', p: 'android', c: '#7aa2ff', img: 'attendance-pincuran', d: 'Aplikasi absensi berbasis Android dengan validasi radius lokasi (geofencing) dan integrasi notifikasi real time.', e: 'Android attendance app with location radius validation (geofencing) and real-time notification integration.', s: ['Kotlin', 'FCM', 'Spring Boot'] },
-    { t: 'Comrel', p: 'web', c: '#5ad19a', img: 'comrel', d: 'Sistem manajemen dan pemantauan program Corporate Social Responsibility (CSR) untuk mengelola bantuan kepada masyarakat secara transparan.', e: 'Management and monitoring system for Corporate Social Responsibility (CSR) programs, handling aid to the community transparently.', s: ['CodeIgniter', 'Vue.js', 'MySQL'] },
-    { t: 'Gatra Finance', p: 'web', c: '#ff6b9a', img: 'gatra-finance', d: 'Sistem pengelolaan keuangan internal perusahaan yang terintegrasi untuk memantau transaksi, anggaran, dan pelaporan finansial.', e: 'Integrated internal finance management system for monitoring transactions, budgets, and financial reporting.', s: ['Laravel', 'Vue.js', 'SQL Server'] },
-    { t: 'Hippam Tirto Wening', p: 'web', c: '#4dc2ff', img: 'hippam-tirto-wening', d: 'Sistem manajemen pembayaran penggunaan air berbasis web yang dirancang untuk mengelola tagihan, pencatatan meteran, dan rekapitulasi transaksi secara akurat.', e: 'Web-based water usage payment management system designed to handle billing, meter readings, and transaction recaps accurately.', s: ['Laravel', 'jQuery', 'MySQL'] },
-    { t: 'Ikatan Alumni', p: 'web', c: '#b48cff', img: 'ikatan-alumni', d: 'Platform jejaring alumni yang memfasilitasi pelacakan data anggota, pengelolaan program donasi, informasi lowongan kerja, serta notifikasi real time.', e: 'Alumni networking platform that supports member data tracking, donation program management, job opening information, and real-time notifications.', s: ['Express.js', 'Supabase', 'FCM'] },
-    { t: 'M3S', p: 'web', c: '#ff8f5a', img: 'm3s', d: 'Sistem enterprise untuk memantau ketersediaan suku cadang dan manajemen manufaktur guna mendukung kelancaran operasional lini produksi.', e: 'Enterprise system for monitoring spare parts availability and manufacturing management to keep production line operations running smoothly.', s: ['SQL Server', 'Spring Boot', 'Vue.js'] },
-    { t: 'POS Toko Alam', p: 'android', c: '#e6c94a', img: 'pos-atk-toko-alam', d: 'Aplikasi Point of Sale berbasis Android untuk toko alat tulis kantor yang dirancang untuk mengelola transaksi penjualan dan pencatatan inventaris secara efisien.', e: 'Android-based Point of Sale app for a stationery store, designed to manage sales transactions and inventory records efficiently.', s: ['Java Android', 'Supabase'] },
-    { t: 'PPDB SMA Unggulan', p: 'web', c: '#6ee0a0', img: 'ppdb-sma-unggulan', d: 'Sistem penerimaan peserta didik baru secara online yang dilengkapi fitur pelacakan rekam jejak alumni hingga perguruan tinggi dan jalur masuk.', e: 'Online new student admission system with features to track alumni records through to universities and admission pathways.', s: ['Laravel', 'Vue.js', 'MySQL'] }
-  ];
+  {
+    t: 'CBM',
+    p: 'web',
+    c: '#ff6b3d',
+    img: 'cbm',
+    d: 'Platform pemantauan kondisi mesin real time untuk mendeteksi kesehatan di berbagai zona operasional, mendukung predictive maintenance, dan mengoptimalkan umur alat industri.',
+    e: 'Real-time machine condition monitoring platform that monitors health across operational zones, supports predictive maintenance, and extends the lifespan of industrial equipment.',
+    s: ['CodeIgniter', 'MySQL', 'jQuery'],
+  },
+  {
+    t: 'OVH',
+    p: 'web',
+    c: '#38d0c0',
+    img: 'ovh',
+    d: 'Sistem manajemen siklus kerja dan evaluasi performa karyawan berbasis Laravel dan Vue.js, dilengkapi notifikasi real time untuk efisiensi operasional.',
+    e: 'Work cycle management and employee performance evaluation system built with Laravel and Vue.js, with real-time notifications for operational efficiency.',
+    s: ['Laravel', 'Vue.js', 'FCM', 'MySQL'],
+  },
+  {
+    t: 'BMS',
+    p: 'web',
+    c: '#f5b83d',
+    img: 'bms',
+    d: 'Sistem manajemen untuk melacak dan menyelesaikan gangguan teknis mesin, dilengkapi analitik untuk mempercepat perbaikan dan menjaga stabilitas produksi.',
+    e: 'Management system for tracking and resolving machine technical issues, with analytics to speed up repairs and keep production stable.',
+    s: ['CodeIgniter', 'Bootstrap', 'MySQL'],
+  },
+  {
+    t: 'Attendance Pincuran',
+    p: 'android',
+    c: '#7aa2ff',
+    img: 'attendance-pincuran',
+    d: 'Aplikasi absensi berbasis Android dengan validasi radius lokasi (geofencing) dan integrasi notifikasi real time.',
+    e: 'Android attendance app with location radius validation (geofencing) and real-time notification integration.',
+    s: ['Kotlin', 'FCM', 'Spring Boot'],
+  },
+  {
+    t: 'Comrel',
+    p: 'web',
+    c: '#5ad19a',
+    img: 'comrel',
+    d: 'Sistem manajemen dan pemantauan program Corporate Social Responsibility (CSR) untuk mengelola bantuan kepada masyarakat secara transparan.',
+    e: 'Management and monitoring system for Corporate Social Responsibility (CSR) programs, handling aid to the community transparently.',
+    s: ['CodeIgniter', 'Vue.js', 'MySQL'],
+  },
+  {
+    t: 'Gatra Finance',
+    p: 'web',
+    c: '#d09f1e',
+    img: 'gatra-finance',
+    d: 'Sistem pengelolaan keuangan internal perusahaan yang terintegrasi untuk memantau transaksi, anggaran, dan pelaporan finansial.',
+    e: 'Integrated internal finance management system for monitoring transactions, budgets, and financial reporting.',
+    s: ['Laravel', 'Vue.js', 'SQL Server'],
+  },
+  {
+    t: 'Hippam Tirto Wening',
+    p: 'web',
+    c: '#4dc2ff',
+    img: 'hippam-tirto-wening',
+    d: 'Sistem manajemen pembayaran penggunaan air berbasis web yang dirancang untuk mengelola tagihan, pencatatan meteran, dan rekapitulasi transaksi secara akurat.',
+    e: 'Web-based water usage payment management system designed to handle billing, meter readings, and transaction recaps accurately.',
+    s: ['Laravel', 'jQuery', 'MySQL'],
+  },
+  {
+    t: 'Ikatan Alumni',
+    p: 'web',
+    c: '#16562b',
+    img: 'ikatan-alumni',
+    d: 'Platform jejaring alumni yang memfasilitasi pelacakan data anggota, pengelolaan program donasi, informasi lowongan kerja, serta notifikasi real time.',
+    e: 'Alumni networking platform that supports member data tracking, donation program management, job opening information, and real-time notifications.',
+    s: ['Express.js', 'Supabase', 'FCM'],
+  },
+  {
+    t: 'M3S',
+    p: 'web',
+    c: '#ff8f5a',
+    img: 'm3s',
+    d: 'Sistem enterprise untuk memantau ketersediaan suku cadang dan manajemen manufaktur guna mendukung kelancaran operasional lini produksi.',
+    e: 'Enterprise system for monitoring spare parts availability and manufacturing management to keep production line operations running smoothly.',
+    s: ['SQL Server', 'Spring Boot', 'Vue.js'],
+  },
+  {
+    t: 'POS Toko Alam',
+    p: 'android',
+    c: '#6649dd',
+    img: 'pos-atk-toko-alam',
+    d: 'Aplikasi Point of Sale berbasis Android untuk toko alat tulis kantor yang dirancang untuk mengelola transaksi penjualan dan pencatatan inventaris secara efisien.',
+    e: 'Android-based Point of Sale app for a stationery store, designed to manage sales transactions and inventory records efficiently.',
+    s: ['Java Android', 'Supabase'],
+  },
+  {
+    t: 'PPDB SMA Unggulan',
+    p: 'web',
+    c: '#6ee0a0',
+    img: 'ppdb-sma-unggulan',
+    d: 'Sistem penerimaan peserta didik baru secara online yang dilengkapi fitur pelacakan rekam jejak alumni hingga perguruan tinggi dan jalur masuk.',
+    e: 'Online new student admission system with features to track alumni records through to universities and admission pathways.',
+    s: ['Laravel', 'Vue.js', 'MySQL'],
+  },
+  {
+    t: 'FMEA',
+    p: 'web',
+    c: '#0f766e',
+    img: 'fmea',
+    d: 'Sistem analisis mode dan efek kegagalan untuk mengidentifikasi potensi risiko proses atau mesin, menilai tingkat keparahan, dan menyusun tindakan pencegahan.',
+    e: 'Failure mode and effect analysis system for identifying potential process or machine risks, assessing severity levels, and planning preventive actions.',
+    s: ['Laravel', 'MySQL', 'jQuery'],
+  },
+  {
+    t: 'RCA',
+    p: 'web',
+    c: '#2563eb',
+    img: 'rca',
+    d: 'Sistem analisis akar masalah untuk menelusuri penyebab utama gangguan mesin atau proses, mendokumentasikan temuan, dan mencegah masalah berulang.',
+    e: 'Root cause analysis system for tracing the underlying causes of machine or process issues, documenting findings, and preventing recurrence.',
+    s: ['Express.js', 'PostgreSQL', 'Vue.js'],
+  },
+  {
+    t: 'TPM',
+    p: 'web',
+    c: '#3c8fbe',
+    img: 'tpm',
+    d: 'Sistem manajemen Total Productive Maintenance untuk mendukung perawatan mandiri dan terencana, meningkatkan keandalan mesin, serta menekan downtime produksi.',
+    e: 'Total Productive Maintenance management system to support autonomous and planned maintenance, improve machine reliability, and reduce production downtime.',
+    s: ['Spring Boot', 'SQL Serve', 'Vue.js'],
+  },
+  {
+    t: 'AYRIZ OIL',
+    p: 'web',
+    c: '#f4a261',
+    img: 'ayriz-oil',
+    d: 'Aplikasi web untuk brand skincare AYRIZ OIL yang menyajikan katalog produk, informasi manfaat perawatan kulit, serta pengelolaan pesanan dan pelanggan.',
+    e: 'Web application for the skincare brand AYRIZ OIL showcasing product catalogs, skin care benefit details, and order as well as customer management.',
+    s: ['Laravel', 'Tailwind CSS', 'MySQL'],
+  },
+];
   var YEARS = 5;
 
   (function () {
